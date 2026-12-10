@@ -14,7 +14,7 @@ The daily puzzles are free for the first week. After that they can be unlocked w
 
 ## Google Play Games (optional)
 
-Google Play Games is off by default. Before it can be turned on, the game asks for your birth year; it is offered only to players aged 13 or older. The birth year stays on your device and is not sent anywhere.
+Google Play Games is off by default. Before it can be turned on, the game asks for your birth year; it is offered only to players aged 13 or older. The birth year is stored with your progress on your device. Inchwise does not send it anywhere; only Android backup may include it, as described above.
 
 If you turn Play Games on in the settings, the game signs in to Google Play Games with your Google account. Google then processes, under the [Google Privacy Policy](https://policies.google.com/privacy):
 
