@@ -19,7 +19,7 @@ Google Play Games is off by default. Before it can be turned on, the game asks f
 If you turn Play Games on in the settings, the game signs in to Google Play Games with your Google account. Google then processes, under the [Google Privacy Policy](https://policies.google.com/privacy):
 
 - your Play Games player profile (gamer name, avatar and player ID),
-- a cloud save of your game progress (stars, in-game coins, daily results and streak), so you can continue on another device,
+- a cloud save of your game progress (stars, dew drops and shop items, daily results and streak), so you can continue on another device,
 - your daily puzzle scores (moves over par and your best streak) on two leaderboards, which other Play Games players can see,
 - diagnostic and usage data that the Play Games SDK collects.
 
