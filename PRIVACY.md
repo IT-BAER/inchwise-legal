@@ -1,12 +1,29 @@
 # Inchwise privacy policy
 
-_Last updated: 9 December 2026_
+_Last updated: 10 December 2026_
 
 Inchwise is a puzzle game for Android by Bruno Miglar (IT-BAER). This policy explains what happens with data when you play it.
 
 ## What the game stores
 
-Inchwise stores your game progress on your device: the stars you earned per level and whether sound is on. This data stays in the app's private storage. If Android backup is turned on for your device, Android may include this progress in your backup. You can delete it at any time by clearing the app's storage or uninstalling the app.
+Inchwise stores your game progress on your device: the stars you earned per level, your daily puzzle results and streak, your settings, and the birth year you entered for Google Play Games (see below). This data stays in the app's private storage. If Android backup is turned on for your device, Android may include this progress in your backup. You can delete it at any time by clearing the app's storage or uninstalling the app.
+
+## Daily puzzle purchase
+
+The daily puzzles are free for the first week. After that they can be unlocked with a one-time in-app purchase. The purchase is handled by Google Play Billing; Google processes the payment under the [Google Privacy Policy](https://policies.google.com/privacy). Inchwise receives only the confirmation that the purchase was made. It never sees your payment details.
+
+## Google Play Games (optional)
+
+Google Play Games is off by default. Before it can be turned on, the game asks for your birth year; it is offered only to players aged 13 or older. The birth year stays on your device and is not sent anywhere.
+
+If you turn Play Games on in the settings, the game signs in to Google Play Games with your Google account. Google then processes, under the [Google Privacy Policy](https://policies.google.com/privacy):
+
+- your Play Games player profile (gamer name, avatar and player ID),
+- a cloud save of your game progress (stars, in-game coins, daily results and streak), so you can continue on another device,
+- your daily puzzle scores (moves over par and your best streak) on two leaderboards, which other Play Games players can see,
+- diagnostic and usage data that the Play Games SDK collects.
+
+Inchwise itself does not receive or store this data on any server. All transfers use an encrypted connection. You can turn Play Games off in the settings at any time. You can delete your Play Games data, including cloud saves and leaderboard scores, in your Play Games profile settings or at [myaccount.google.com](https://myaccount.google.com).
 
 ## Play statistics during testing
 
@@ -20,11 +37,11 @@ Test versions can open a feedback survey in your browser. The survey runs on Goo
 
 ## What the game does not do
 
-Inchwise has no ads, no analytics service, no tracking and no accounts. It asks you for no permissions and has no internet access.
+Inchwise has no ads, no analytics service of its own, no tracking and no own accounts. It uses the internet only for the in-app purchase and, if you turn it on, Google Play Games. Apart from these two, it sends no data.
 
 ## Children
 
-Inchwise does not knowingly collect personal information from anyone, including children.
+Inchwise does not knowingly collect personal information from anyone, including children. Google Play Games is offered only to players who enter a birth year showing they are 13 or older.
 
 ## Changes
 
